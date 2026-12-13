@@ -1,6 +1,7 @@
 ## Olá Mundo!!
- - Atualmente cursando Análise e Desenvolvimento de Sistemas<br>
- - Faculdade de Educação Tecnológica do Estado do Rio de Janeiro<br>
+ - Analista desenvolvedor com foco em Java, Python, SQL<br>
+ - Graduado em Análise e Desenvolvimento de Sistemas<br>
+ - Pós graduado em Engenharia de Software - PUC Minas<br>
  <div>
   <a href="https://github.com/crisneisantos">
   <img height="150em" src="https://github-readme-stats.vercel.app/api?username=crisneisantos&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
@@ -10,6 +11,11 @@
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Rafa-CSS" height="30" width="40" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+ <img align="center" alt="Rafa-CSS" height="30" width="40" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+ 
+  
+          
 </div>
  ___________
 <div>
